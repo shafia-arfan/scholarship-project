@@ -20,8 +20,8 @@ sql::Connection* connectDatabase()
 
         con = driver->connect(
             "tcp://127.0.0.1:3306",
-            "root",
-            "my@password"
+"scholarship_app",
+"YOUR_NEW_PASSWORD"
         );
 
         con->setSchema("scholarship_db");
